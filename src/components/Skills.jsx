@@ -13,7 +13,7 @@ const skillGroups = [
   },
   {
     title: 'Cybersecurity & GRC',
-    skills: ['NIST', 'ISO 27001', 'Risk Assessment', 'Security Governance', 'Vulnerability Scanning', 'Kali Linux', 'Nmap', 'Burp Suite', 'Wireshark', 'Metasploit', 'ADB Mobile Testing'],
+    skills: ['NIST', 'ISO 27001', 'Risk Assessment', 'Security Governance', 'Vulnerability Scanning', 'Kali Linux', 'Nmap', 'Burp Suite', 'Wireshark', 'Wazuh', 'Metasploit', 'ADB Mobile Testing'],
   },
 ]
 
@@ -78,11 +78,10 @@ export default function Skills() {
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-medium text-violet-300">{cred.issuer}</span>
                     <span
-                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium ${
-                        isVerified
-                          ? 'border border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
-                          : 'border border-amber-500/30 bg-amber-500/10 text-amber-300'
-                      }`}
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium ${isVerified
+                        ? 'border border-emerald-500/30 bg-emerald-500/10 text-emerald-300'
+                        : 'border border-amber-500/30 bg-amber-500/10 text-amber-300'
+                        }`}
                     >
                       {isVerified ? <CheckCircle2 size={11} /> : <Clock size={11} />}
                       {cred.status}
