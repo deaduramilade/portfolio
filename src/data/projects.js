@@ -1,6 +1,16 @@
 // Public project metadata only. Add real, public URLs when each project is ready.
 export const projects = [
   {
+    id: 'remediatehq',
+    title: 'RemediateHQ',
+    category: 'GRC / Cybersecurity',
+    description: 'Production Control Evidence and Compliance Assurance Platform mapped to NIST CSF 2.0. Enforces decoupled evidence review vs. independent effectiveness testing, server-side Segregation of Duties (403), immutable versioned evidence storage, FIDO2/WebAuthn Passkeys, Cloudflare Turnstile, compromise recovery lockdown, NDPA/GDPR DSAR workflows, and live-parity CSV/PDF audit reporting.',
+    technologies: ['Next.js 15', 'FastAPI', 'PostgreSQL', 'NIST CSF 2.0', 'WebAuthn Passkeys', 'Cloudflare Turnstile', 'Railway'],
+    github: 'https://github.com/deaduramilade/Remediate-HQ',
+    liveDemo: 'https://remediatehq.tech',
+    featured: true,
+  },
+  {
     id: 'oblivionsec-ai',
     title: 'OblivionSec-AI',
     category: 'AI / Agent',
