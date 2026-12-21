@@ -15,6 +15,16 @@ export const site = {
   },
   credentials: [
     {
+      id: 'cybersecurity-grc-engineering',
+      title: 'Certified Governance, Risk and Compliance (GRC) Engineer — Distinction',
+      issuer: 'International Cybersecurity & Digital Forensics Academy (ICDFA)',
+      date: 'Dec 2026',
+      status: 'Verified',
+      category: 'Governance, Risk and Compliance (GRC)',
+      url: '/certificates/ICDFA-CGRCE-Certificate-2025-GCR-12878.pdf',
+      description: 'Awarded with Distinction (12-month accredited program, ACTD ref: ACTD-GNA379N). Certificate ID: CRT-20261218-79626D0CE530 · Reg: 2025/GCR/12878 · Alumni: ALU/26/000530.',
+    },
+    {
       id: 'aws-cloud-security',
       title: 'AWS Academy Graduate – Cloud Security Foundations',
       issuer: 'Amazon Web Services (AWS)',
@@ -63,16 +73,6 @@ export const site = {
       category: 'Networking',
       url: 'https://drive.google.com/file/d/1vm314d_ZS1NWNPVYTnqgBzT1AnUj7UWg/view?usp=drive_link',
       description: 'Foundational computer networking protocols, TCP/IP, OSI model, packet routing, and network defense principles.',
-    },
-    {
-      id: 'cybersecurity-grc-engineering',
-      title: 'Governance, Risk and Compliance (GRC) Engineering',
-      issuer: 'International Cybersecurity & Digital Forensics Academy (ICDFA)',
-      date: 'In Progress',
-      status: 'In Progress',
-      category: 'Governance, Risk and Compliance (GRC)',
-      url: '', // Optional in-progress link
-      description: 'In-depth engineering focus on NIST, ISO 27001 compliance frameworks, risk assessment, and technical security audit processes.',
     },
     {
       id: 'ztm-ethical-hacking',
