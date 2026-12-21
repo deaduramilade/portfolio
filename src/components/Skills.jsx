@@ -97,17 +97,29 @@ export default function Skills() {
                 </div>
 
                 <div className="mt-5 border-t border-white/5 pt-3">
-                  <div className="flex items-center justify-between text-xs text-zinc-500">
+                  <div className="flex items-center justify-between gap-2 text-xs text-zinc-500">
                     <span>{cred.date}</span>
-                    {cred.url ? (
-                      <a
-                        href={cred.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 font-medium text-violet-400 transition hover:text-violet-300 hover:underline"
-                      >
-                        Verify <ExternalLink size={12} />
-                      </a>
+                    {cred.url || cred.verifyUrl ? (
+                      <div className="flex items-center gap-3">
+                        {cred.url && cred.verifyUrl && (
+                          <a
+                            href={cred.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 font-medium text-zinc-300 transition hover:text-white hover:underline"
+                          >
+                            Certificate <ExternalLink size={12} />
+                          </a>
+                        )}
+                        <a
+                          href={cred.verifyUrl || cred.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-medium text-violet-400 transition hover:text-violet-300 hover:underline"
+                        >
+                          Verify <ExternalLink size={12} />
+                        </a>
+                      </div>
                     ) : (
                       <span className="text-[11px] text-zinc-600">Verification in review</span>
                     )}

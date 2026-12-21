@@ -22,6 +22,7 @@ export const site = {
       status: 'Verified',
       category: 'Governance, Risk and Compliance (GRC)',
       url: '/certificates/ICDFA-CGRCE-Certificate-2025-GCR-12878.pdf',
+      verifyUrl: 'https://campus.icdfa.edu.ng/verify/record?code=12F1CECF56C4696864EA',
       description: 'Awarded with Distinction (12-month accredited program, ACTD ref: ACTD-GNA379N). Certificate ID: CRT-20261218-79626D0CE530 · Reg: 2025/GCR/12878 · Alumni: ALU/26/000530.',
     },
     {
