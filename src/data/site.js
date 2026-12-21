@@ -32,8 +32,9 @@ export const site = {
       date: 'Aug 2026',
       status: 'Verified',
       category: 'Cloud Security',
-      url: 'https://drive.google.com/file/d/19YxtIjYEBO2q5q3paJpMapcT80Jaz5Bk/view?usp=sharing',
-      description: 'Hands-on enterprise cloud security architecture, IAM policy enforcement, threat detection, and compliance governance in AWS.',
+      url: '/certificates/AWS-Cloud-Security-Foundations-2026.pdf',
+      verifyUrl: 'https://www.credly.com/go/C3dq8uLm',
+      description: 'Hands-on enterprise cloud security architecture, IAM policy enforcement, threat detection, and compliance governance in AWS (20 hours).',
     },
     {
       id: 'aws-cloud-foundations',
@@ -42,8 +43,9 @@ export const site = {
       date: 'Mar 2026',
       status: 'Verified',
       category: 'Cloud Architecture',
-      url: 'https://drive.google.com/file/d/12i8pGqLX-Py31WD5ncj30RAWRlD45-hQ/view?usp=drive_link',
-      description: 'Core cloud computing fundamentals, distributed infrastructure, storage, networking, and cloud operational excellence.',
+      url: '/certificates/AWS-Cloud-Foundations-2026.pdf',
+      verifyUrl: 'https://www.credly.com/go/UFRqqY6H',
+      description: 'Core cloud computing fundamentals, distributed infrastructure, storage, networking, and cloud operational excellence (20 hours).',
     },
     {
       id: 'copilot-studio',
@@ -52,7 +54,7 @@ export const site = {
       date: 'May 2026',
       status: 'Verified',
       category: 'AI Agents',
-      url: 'https://drive.google.com/file/d/1DfbeFNseTMhcVThuq6egseSP1L-Ez_KR/view?usp=sharing',
+      url: '/certificates/Microsoft-Copilot-Studio-Agent-Build-a-Thon-2026.png',
       description: 'Enterprise credential awarded for architecting custom multi-step AI agents and automating complex operational workflows.',
     },
     {
@@ -62,8 +64,8 @@ export const site = {
       date: 'Feb 2026',
       status: 'Verified',
       category: 'AI & Automation',
-      url: 'https://drive.google.com/file/d/1G3TuTWLlkuhnaWe_8toPfPRBxNYZB2Px/view?usp=sharing',
-      description: 'Advanced prompt engineering, agentic AI architecture, and AI-augmented developer workflows.',
+      url: '/certificates/Founderz-Microsoft-AI-Agent-Explorer-2026.pdf',
+      description: 'Advanced prompt engineering, agentic AI architecture, and AI-augmented developer workflows. Hash: AF59D7BAD35B4AC8CBFB3714D0F5E6437EEBC835.',
     },
     {
       id: 'cisco-networking-basics',
@@ -72,7 +74,7 @@ export const site = {
       date: 'Mar 2026',
       status: 'Verified',
       category: 'Networking',
-      url: 'https://drive.google.com/file/d/1vm314d_ZS1NWNPVYTnqgBzT1AnUj7UWg/view?usp=drive_link',
+      url: '/certificates/Cisco-Networking-Basics-ICDFA-2026.pdf',
       description: 'Foundational computer networking protocols, TCP/IP, OSI model, packet routing, and network defense principles.',
     },
     {

@@ -101,24 +101,30 @@ export default function Skills() {
                     <span>{cred.date}</span>
                     {cred.url || cred.verifyUrl ? (
                       <div className="flex items-center gap-3">
-                        {cred.url && cred.verifyUrl && (
+                        {cred.url && (
                           <a
                             href={cred.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 font-medium text-zinc-300 transition hover:text-white hover:underline"
+                            className={`inline-flex items-center gap-1 font-medium transition hover:underline ${
+                              cred.verifyUrl
+                                ? 'text-zinc-300 hover:text-white'
+                                : 'text-violet-400 hover:text-violet-300'
+                            }`}
                           >
                             Certificate <ExternalLink size={12} />
                           </a>
                         )}
-                        <a
-                          href={cred.verifyUrl || cred.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 font-medium text-violet-400 transition hover:text-violet-300 hover:underline"
-                        >
-                          Verify <ExternalLink size={12} />
-                        </a>
+                        {cred.verifyUrl && (
+                          <a
+                            href={cred.verifyUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 font-medium text-violet-400 transition hover:text-violet-300 hover:underline"
+                          >
+                            Verify <ExternalLink size={12} />
+                          </a>
+                        )}
                       </div>
                     ) : (
                       <span className="text-[11px] text-zinc-600">Verification in review</span>
