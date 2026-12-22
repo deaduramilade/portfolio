@@ -26,6 +26,16 @@ export const site = {
       description: 'Awarded with Distinction (12-month accredited program, ACTD ref: ACTD-GNA379N). Certificate ID: CRT-20261218-79626D0CE530 · Reg: 2025/GCR/12878 · Alumni: ALU/26/000530.',
     },
     {
+      id: 'icdfa-certificate-of-honour',
+      title: 'Certificate of Honour — Commandant’s Award for Academic Excellence',
+      issuer: 'International Cybersecurity & Digital Forensics Academy (ICDFA)',
+      date: 'Dec 2026',
+      status: 'Verified',
+      category: 'Academic Honour',
+      url: '/certificates/ICDFA-Certificate-of-Honour-2026-Roll-of-Honour.pdf',
+      description: 'Named to the 2026 Academic Roll of Honour for outstanding academic achievement in GRC Engineering (CGRCE). ACTD ref: ACTD-GNA379N · Certificate ID: CRT-20261221-9D4E0B19776F · Reg: 2025/GCR/12878.',
+    },
+    {
       id: 'aws-cloud-security',
       title: 'AWS Academy Graduate – Cloud Security Foundations',
       issuer: 'Amazon Web Services (AWS)',
